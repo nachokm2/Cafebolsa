@@ -1,0 +1,10 @@
+# Normaliza saltos de línea a LF en el repositorio (compatible Windows/Mac/Linux)
+* text=auto eol=lf
+
+# Archivos binarios — sin conversión
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.ico  binary
+*.exe  binary
+*.dmg  binary

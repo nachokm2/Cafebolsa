@@ -1,0 +1,136 @@
+.close-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+}
+
+.close-modal {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.75rem;
+  width: 420px;
+  max-height: 85vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  box-shadow: 0 20px 60px rgba(0,0,0,.5);
+}
+
+.close-title {
+  font-size: 1.1rem;
+  color: var(--gold);
+  font-family: var(--mono);
+  text-align: center;
+}
+
+.close-section h3 {
+  font-size: 0.72rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.6rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.3rem;
+}
+
+.close-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  padding: 0.2rem 0;
+  color: var(--text);
+}
+.close-row span { color: var(--muted); }
+
+.close-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.close-stat {
+  background: var(--bg-dark);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.6rem 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+.close-stat.highlight { border-color: rgba(245,158,11,.4); background: rgba(245,158,11,.06); }
+.close-stat span  { font-size: 0.65rem; color: var(--muted); text-transform: uppercase; }
+.close-stat strong { font-family: var(--mono); font-size: 1rem; }
+.close-stat .gold  { color: var(--gold); font-size: 1.1rem; }
+
+.close-top { list-style: none; display: flex; flex-direction: column; gap: 0.35rem; }
+
+.close-top-item {
+  display: grid;
+  grid-template-columns: 24px 1fr auto auto;
+  gap: 0.4rem;
+  align-items: center;
+  font-size: 0.78rem;
+  padding: 0.3rem 0.5rem;
+  background: var(--bg-dark);
+  border-radius: 6px;
+}
+.cti-rank { color: var(--gold); font-weight: 700; font-family: var(--mono); }
+.cti-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cti-qty  { color: var(--muted); font-family: var(--mono); }
+.cti-rev  { color: var(--gold); font-family: var(--mono); font-weight: 600; }
+
+.close-confirm {
+  background: rgba(239,68,68,.08);
+  border: 1px solid rgba(239,68,68,.2);
+  border-radius: 8px;
+  padding: 0.75rem;
+}
+
+.close-check {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.close-check input { width: 16px; height: 16px; cursor: pointer; accent-color: var(--gold); }
+
+.close-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.btn-cancel-close {
+  flex: 1;
+  padding: 0.65rem;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.88rem;
+  transition: border-color .2s, color .2s;
+}
+.btn-cancel-close:hover { border-color: var(--red); color: var(--red); }
+
+.btn-confirm-close {
+  flex: 2;
+  padding: 0.65rem;
+  background: var(--red);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition: opacity .2s;
+}
+.btn-confirm-close:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn-confirm-close:hover:not(:disabled) { opacity: 0.85; }
